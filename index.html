@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forbush Drive In | Frozen Custard & Summer Classics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .logo-font {
+      font-family: 'Pacifico', cursive;
+    }
+
+    .glass {
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.08);
+    }
+
+    .floating {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .glow:hover {
+      box-shadow: 0 0 30px rgba(255,105,180,.5);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#fff8ef] text-[#3a2414] overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 w-full z-50 glass border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <h1 class="logo-font text-3xl text-white drop-shadow-lg">Forbush</h1>
+
+      <div class="hidden md:flex gap-8 text-white font-semibold">
+        <a href="#menu" class="hover:text-pink-300 transition">Menu</a>
+        <a href="#about" class="hover:text-pink-300 transition">About</a>
+        <a href="#hours" class="hover:text-pink-300 transition">Hours</a>
+        <a href="#reviews" class="hover:text-pink-300 transition">Reviews</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative h-screen flex items-center justify-center text-center px-6 overflow-hidden"
+    style="background-image:url('https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?q=80&w=1600&auto=format&fit=crop'); background-size:cover; background-position:center;">
+
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-pink-900/40"></div>
+
+    <div class="absolute top-24 left-10 w-32 h-32 bg-pink-400/20 rounded-full blur-3xl floating"></div>
+    <div class="absolute bottom-24 right-10 w-48 h-48 bg-yellow-300/20 rounded-full blur-3xl floating"></div>
+
+    <div class="relative z-10 max-w-4xl text-white">
+      <p class="uppercase tracking-[0.4em] text-sm mb-4">New Castle, Pennsylvania</p>
+
+      <h1 class="text-5xl md:text-8xl font-black leading-tight mb-6 drop-shadow-2xl">
+        A Summer Tradition Since The Good Old Days
+      </h1>
+
+      <p class="text-lg md:text-2xl mb-10 text-white/90 max-w-2xl mx-auto">
+        Homemade frozen custard, giant sundaes, and unforgettable summer nights.
+      </p>
+
+      <div class="flex flex-wrap gap-4 justify-center">
+        <a href="#menu" class="bg-pink-500 hover:bg-pink-600 transition px-8 py-4 rounded-full font-bold text-lg shadow-2xl glow">
+          View Menu
+        </a>
+
+        <a href="https://maps.google.com/?q=3462+Ellwood+Rd+New+Castle+PA"
+          target="_blank"
+          class="bg-white text-black hover:bg-neutral-200 transition px-8 py-4 rounded-full font-bold text-lg shadow-2xl">
+          Get Directions
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED ITEMS -->
+  <section id="menu" class="py-28 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl md:text-6xl font-black mb-4">Customer Favorites</h2>
+      <p class="text-xl text-[#6d4d3a]">Freshly served classics everyone comes back for.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8"> 
+
+      <!-- FEATURE CARDS -->
+
+      <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?q=80&w=1200&auto=format&fit=crop"
+          class="h-72 w-full object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-bold">Black Raspberry Custard</h3>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?q=80&w=1200&auto=format&fit=crop"
+          class="h-72 w-full object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-bold">Classic Twist Cone</h3>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1464306076886-da185f6a9d05?q=80&w=1200&auto=format&fit=crop"
+          class="h-72 w-full object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-bold">Hot Fudge Sundae</h3>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?q=80&w=1200&auto=format&fit=crop"
+          class="h-72 w-full object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-bold">Banana Split</h3>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="bg-[#f7e3cf] py-24 px-6 relative overflow-hidden">
+
+  <div class="absolute -top-20 -right-20 w-72 h-72 bg-pink-300/30 rounded-full blur-3xl"></div>
+    <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-5xl font-black mb-6">The Taste Of Summer</h2>
+
+        <p class="text-lg leading-8 text-[#5a3f2c] mb-6">
+          For generations, families have gathered here for frozen custard,
+          sundaes, milkshakes, and summer memories.
+        </p>
+
+        <p class="text-lg leading-8 text-[#5a3f2c]">
+          Every visit is made to bring back that perfect summer feeling.
+        </p>
+      </div>
+
+      <div>
+        <img
+          src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&w=1400&auto=format&fit=crop"
+          class="rounded-3xl shadow-2xl"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section id="hours" class="py-24 px-6 max-w-6xl mx-auto">
+    <div class="bg-white rounded-[40px] shadow-2xl p-10 md:p-16 grid lg:grid-cols-2 gap-12">
+
+      <div>
+        <h2 class="text-5xl font-black mb-8">Visit Us</h2>
+
+        <div class="space-y-4 text-xl text-[#5a3f2c]">
+          <p>3462 Ellwood Rd</p>
+          <p>New Castle, PA 16101</p>
+          <p>(724) 658-2663</p>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-4xl font-black mb-8">Hours</h3>
+
+        <div class="space-y-4 text-xl text-[#5a3f2c]">
+          <div class="flex justify-between border-b pb-3">
+            <span>Monday</span>
+            <span>Closed</span>
+          </div>
+
+          <div class="flex justify-between border-b pb-3">
+            <span>Tuesday - Thursday</span>
+            <span>12PM – 10PM</span>
+          </div>
+
+          <div class="flex justify-between border-b pb-3">
+            <span>Friday - Saturday</span>
+            <span>12PM – 10:30PM</span>
+          </div>
+
+          <div class="flex justify-between border-b pb-3">
+            <span>Sunday</span>
+            <span>12:30PM – 10PM</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="bg-[#ffe0eb] py-24 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-5xl font-black mb-16">What Customers Say</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-3xl p-8 shadow-xl">
+          <p class="text-xl leading-8 mb-8 text-[#5a3f2c]">
+            “Best frozen custard around. Worth the drive every summer.”
+          </p>
+          <p class="font-bold text-lg">— Local Customer</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 shadow-xl">
+          <p class="text-xl leading-8 mb-8 text-[#5a3f2c]">
+            “Huge portions, amazing flavors, and that classic drive-in feeling.”
+          </p>
+          <p class="font-bold text-lg">— Google Review</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 shadow-xl">
+          <p class="text-xl leading-8 mb-8 text-[#5a3f2c]">
+            “This place feels like summer in Pennsylvania.”
+          </p>
+          <p class="font-bold text-lg">— Returning Visitor</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <!-- INSTAGRAM SECTION -->
+  <section class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-5xl font-black mb-6">Summer Moments</h2>
+      <p class="text-xl text-[#6d4d3a] mb-16">Follow us for new flavors and summer memories.</p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&w=1000&auto=format&fit=crop" class="rounded-3xl h-64 w-full object-cover hover:scale-105 transition duration-300 shadow-xl" />
+        <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?q=80&w=1000&auto=format&fit=crop" class="rounded-3xl h-64 w-full object-cover hover:scale-105 transition duration-300 shadow-xl" />
+        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1000&auto=format&fit=crop" class="rounded-3xl h-64 w-full object-cover hover:scale-105 transition duration-300 shadow-xl" />
+        <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?q=80&w=1000&auto=format&fit=crop" class="rounded-3xl h-64 w-full object-cover hover:scale-105 transition duration-300 shadow-xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#3a2414] text-white py-12 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-10">
+      <div>
+        <h3 class="text-3xl font-black mb-4">Forbush Drive In</h3>
+        <p class="text-white/80 max-w-md leading-7">
+          Frozen custard, cones, sundaes, and classic drive-in memories.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-xl mb-4">Quick Links</h4>
+        <div class="space-y-2 text-white/80">
+          <p>Menu</p>
+          <p>Hours</p>
+          <p>Directions</p>
+          <p>Contact</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 mt-12 pt-8 text-center text-white/60">
+      © 2026 Forbush Drive In — Website Design Concept
+    </div>
+  </footer>
+
+</body>
+</html>
